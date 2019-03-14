@@ -75,7 +75,7 @@ For structured data storage an sql database will be used, this will probably be 
 For file storage like project-documentation the file system or g2 github repository can be used. Repo storage is an option if one is linked to the project.
 
 **Web server**
-The web server will be written in Clojure. A functional, multipurpose language with lips syntax.
+The web server will be written in Clojure. A functional, multipurpose language with lisp syntax.
 The server can optionally be extended to serve a fully functional REST interface although this is not necessarily needed to begin with.
 
 It will also be splitted in a several logically separatable parts. The division will probably result in 3 parts.
