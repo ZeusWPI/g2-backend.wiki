@@ -80,7 +80,7 @@ The server can optionally be extended to serve a fully functional REST interface
 
 It will also be splitted in a several logically separatable parts. The division will probably result in 3 parts.
 
-* The webserver receiving the requests of the website, serving the correct webpages on simple get-requests.
+* The webserver receiving the requests of the users, serving the correct webpages on simple get-requests.
 * A webserver listening to all the repository hooks made as a result of project-repository links. This server will correctly propagate all repo changes into the g2 project structure in an asynchronous way.
 * And lastly there is a bussiness layer independent of the webserver controllers which will be used by both the parts above to save, edit and serve data.
 
