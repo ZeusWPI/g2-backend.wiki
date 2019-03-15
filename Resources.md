@@ -32,6 +32,10 @@ Includes the tooling setup (in pure emacs), repl explanation, a bottom up guide 
 Cursive will in the feature be released as standalone editor focused on clojure programming.
 
 #### Vim
+* [A pretty explanation of how you can enable vim to help you code clojure](https://thoughtbot.com/blog/writing-clojure-in-vim)
+* [A vim toolset guide](https://juxt.pro/blog/posts/vim-1.html)
+* [vim-fireplace](https://github.com/tpope/vim-fireplace): Vim repl support
+* [vim runtime files for clojure](https://github.com/guns/vim-clojure-static)
 
 ### Useful libraries (some are in this project)
 * [Database migrations](https://github.com/yogthos/migratus)
