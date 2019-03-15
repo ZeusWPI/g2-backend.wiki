@@ -1,5 +1,7 @@
 # Resources
 
+The project uses [luminus](http://www.luminusweb.net/) as bootstrap to setup a micro-framework with useful libraries. They have amazing documentation with examples for almost everything they include
+
 ## Clojure
 ### Guides
 * [A very complete guide for the clojure language](https://www.braveclojure.com/introduction/).
