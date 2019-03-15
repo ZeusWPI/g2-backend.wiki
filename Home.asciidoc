@@ -1,3 +1,5 @@
 Welcome to the g2 wiki!
 
 You can find a first version of the https://github.com/ZeusWPI/g2/wiki/SRS[Software Requirement Specification] here. (Or something like it)
+
+A list of useful resources for developing this application can be found https://github.com/ZeusWPI/g2/wiki/Resources[here] 
