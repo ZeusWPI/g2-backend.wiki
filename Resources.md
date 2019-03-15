@@ -21,7 +21,7 @@ Includes the tooling setup (in pure emacs), repl explanation, a bottom up guide 
 
 #### [Spacemacs](http://spacemacs.org/) (Emacs + vim)
 * [Clojure layer](http://spacemacs.org/layers/+lang/clojure/README.html)
-* [Some guy's comprehensive writeup about his emacs+clojure workflow](https://practicalli.github.io/spacemacs/)
+* [Some guy's comprehensive writeup about his spacemacs+clojure workflow](https://practicalli.github.io/spacemacs/)
 
 #### Emacs
 * [A cheatsheat with keybindings and explanations about basic editing in emacs](http://sachachua.com/blog/wp-content/uploads/2013/05/How-to-Learn-Emacs8.png)
