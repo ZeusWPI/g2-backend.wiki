@@ -1,6 +1,7 @@
 Welcome to the g2 wiki!
 
-The project is generated using [Luminus](http://www.luminusweb.net/) version "3.10.40" with the options [sqlite, cljs, auth]
+The project is generated using http://www.luminusweb.net[luminus] version "3.10.40" with the options [sqlite, cljs, auth]
+
 
 You can find a first version of the https://github.com/ZeusWPI/g2/wiki/SRS[Software Requirement Specification] here. (Or something like it)
 
